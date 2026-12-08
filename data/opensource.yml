@@ -131,6 +131,10 @@
   repo: server-status-project/server-status
   description: null
   stars: 408
+- name: SiteWatcher
+  url: https://github.com/NikKurkov/sitewatcher
+  repo: NikKurkov/sitewatcher
+  description: Self-hosted website monitoring with response-time history, TLS certificate and domain expiry checks, and optional public status pages. MIT.
 - name: StashBoard
   url: http://www.stashboard.org/
   repo: twilio/stashboard
